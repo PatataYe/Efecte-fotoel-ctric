@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Photoelectric Effect Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        width: 100vw;
+        height: 100vh;
+        font-family: "Segoe UI", sans-serif;
+        background: #111111;
+        color: #fff;
+      }
+
+      canvas {
+        display: block;
+      }
+
+      /* Sliders */
+      input[type="range"] {
+        -webkit-appearance: none;
+        width: 200px;
+        height: 10px;
+        border-radius: 5px;
+        background: #ccc; /* Light track */
+        outline: none;
+        transition: background 0.3s;
+        margin-bottom: 12px;
+      }
+
+      input[type="range"]:hover {
+        background: #ebf7eb;
+      }
+
+      input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: #0059ff; /* Bright blue thumb */
+        cursor: pointer;
+        box-shadow: 0 0 3px lab(33.69% 61.35 -27.54);
+      }
+
+      input[type="range"]::-moz-range-thumb {
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: #419dff;
+        cursor: pointer;
+        box-shadow: 0 0 3px rgba(0, 0, 0, 0.4);
+      }
+    </style>
+  </head>
+  <body>
+    <script src="sketch.js"></script>
+  </body>
+</html>
